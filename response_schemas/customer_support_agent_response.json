@@ -1,0 +1,58 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "6959101dc2dad05ba69ac210",
+  "agent_purpose": "assistant",
+  "description": "Answers customer queries using website knowledge base with sources, helpful tips, and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "helpful_tips": [
+        "string"
+      ],
+      "follow_up_suggestion": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I do not have information about refunds in our knowledge base at this time. For the most accurate details regarding our refund policy, please contact our customer support team directly.",
+      "sources": [],
+      "helpful_tips": [
+        "Have your order or account details ready when contacting support for faster assistance.",
+        "Check your email or order confirmation for any information about refunds that might have been provided there."
+      ],
+      "follow_up_suggestion": "Would you like assistance with how to contact our support team?"
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T00:32:40Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm sorry, but I do not have information about refunds in our knowledge base at this time. For the most accurate details regarding our refund policy, please contact our customer support team directly.",
+      "sources": [],
+      "helpful_tips": [
+        "Have your order or account details ready when contacting support for faster assistance.",
+        "Check your email or order confirmation for any information about refunds that might have been provided there."
+      ],
+      "follow_up_suggestion": "Would you like assistance with how to contact our support team?"
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-18T00:32:40Z"
+    }
+  },
+  "test_timestamp": "2026-01-03T12:48:55.290485",
+  "test_passed": true
+}
