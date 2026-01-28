@@ -1,0 +1,17 @@
+{
+  "success": true,
+  "agent_id": "6979aaf7a5d355f8aa4894a3",
+  "agent_name": "Customer Support Agent",
+  "test_message": "How can I reset my password?",
+  "user_id": "test-user-33c4fa7b-e15d-4c01-894f-b1b4df4f4878",
+  "session_id": "test-session-7a95a403-48d",
+  "timestamp": "2026-01-28T06:23:41.829Z",
+  "response": "I'll help you reset your password. Here are the typical steps to reset your password:\n\n1. Go to the login page of our website\n2. Click on the \"Forgot Password\" or \"Reset Password\" link\n3. Enter the email address associated with your account\n4. You'll receive a password reset link via email\n5. Click the link and follow the instructions to create a new password\n\nSome important tips:\n- Make sure to check your spam/junk folder if you don't see the reset email\n- Choose a strong, unique password with a mix of uppercase and lowercase letters, numbers, and symbols\n- Avoid using easily guessable passwords like birthdays or common words\n\nIf you're experiencing any issues with the password reset process, please contact our customer support team, and we'll be happy to assist you further.\n\nIs there anything else I can help you with today?",
+  "raw_response": "I'll help you reset your password. Here are the typical steps to reset your password:\n\n1. Go to the login page of our website\n2. Click on the \"Forgot Password\" or \"Reset Password\" link\n3. Enter the email address associated with your account\n4. You'll receive a password reset link via email\n5. Click the link and follow the instructions to create a new password\n\nSome important tips:\n- Make sure to check your spam/junk folder if you don't see the reset email\n- Choose a strong, unique password with a mix of uppercase and lowercase letters, numbers, and symbols\n- Avoid using easily guessable passwords like birthdays or common words\n\nIf you're experiencing any issues with the password reset process, please contact our customer support team, and we'll be happy to assist you further.\n\nIs there anything else I can help you with today?",
+  "response_type": "string",
+  "has_knowledge_base": true,
+  "api_metadata": {
+    "status": 200,
+    "statusText": "OK"
+  }
+}

@@ -1,58 +1,43 @@
 {
   "agent_name": "Customer Support Agent",
-  "agent_id": "6959101dc2dad05ba69ac210",
-  "agent_purpose": "assistant",
-  "description": "Answers customer queries using website knowledge base with sources, helpful tips, and follow-up suggestions",
+  "agent_id": "6979aaf7a5d355f8aa4894a3",
+  "agent_purpose": "customer_support",
+  "description": "Customer support agent that answers queries using website documentation knowledge base with friendly, context-aware responses",
   "response_schema": {
-    "status": "string",
+    "status": "string (success|error)",
     "result": {
-      "answer": "string",
-      "sources": [
-        "any"
-      ],
-      "helpful_tips": [
-        "string"
-      ],
-      "follow_up_suggestion": "string"
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
     },
     "metadata": {
       "agent_name": "string",
-      "timestamp": "string"
+      "timestamp": "string (ISO)"
     }
   },
   "example_response": {
-    "status": "error",
+    "status": "success",
     "result": {
-      "answer": "I'm sorry, but I do not have information about refunds in our knowledge base at this time. For the most accurate details regarding our refund policy, please contact our customer support team directly.",
-      "sources": [],
-      "helpful_tips": [
-        "Have your order or account details ready when contacting support for faster assistance.",
-        "Check your email or order confirmation for any information about refunds that might have been provided there."
-      ],
-      "follow_up_suggestion": "Would you like assistance with how to contact our support team?"
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
     },
     "metadata": {
       "agent_name": "Customer Support Agent",
-      "timestamp": "2024-06-18T00:32:40Z"
+      "timestamp": "2025-01-15T10:30:00Z"
     }
   },
-  "is_actual_tested": true,
-  "actual_test_response": {
-    "status": "error",
-    "result": {
-      "answer": "I'm sorry, but I do not have information about refunds in our knowledge base at this time. For the most accurate details regarding our refund policy, please contact our customer support team directly.",
-      "sources": [],
-      "helpful_tips": [
-        "Have your order or account details ready when contacting support for faster assistance.",
-        "Check your email or order confirmation for any information about refunds that might have been provided there."
-      ],
-      "follow_up_suggestion": "Would you like assistance with how to contact our support team?"
-    },
-    "metadata": {
-      "agent_name": "Customer Support Agent",
-      "timestamp": "2024-06-18T00:32:40Z"
-    }
-  },
-  "test_timestamp": "2026-01-03T12:48:55.290485",
-  "test_passed": true
+  "is_actual_tested": false,
+  "test_timestamp": null,
+  "test_message_used": "Hello, provide a sample response",
+  "raw_test_response": "Hello there! I'm happy to help you today. As a customer support specialist, I'm ready to assist you with any questions or concerns you might have. What can I help you with? Feel free to ask about our services, products, or any support you need, and I'll do my best to provide you with clear and helpful information.\n\nIs there a specific topic or issue you'd like to discuss? I'm here to make your experience as smooth and pleasant as possible.",
+  "test_error": "Response not valid JSON: Expecting value: line 1 column 1 (char 0)"
 }
